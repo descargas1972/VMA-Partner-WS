@@ -13,7 +13,3 @@ For a consolidated report all the spreadsheets should be in the same folder and 
 
 To generate a report for each spreadsheet (usually datacenter) each spreadsheet should be alone in the procesing folder, execute rvt2doc, copy or rename the generated file, replace the spreadsheet by the next one, and so on.
 
-**Report contents**
-
-For help about the report provided information take a look into the [rvt2doc-Guide](https://gitlab.consulting.redhat.com/marmendo/rvt2doc/-/wikis/rvt2doc-Guide)
-
